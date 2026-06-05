@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vision Club Career Match Challenge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-bubbles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <main class="game-shell">
+    <section class="hero glass-card">
+      <p class="eyebrow">Career Guidance • Competitive Exams • Memory Fun</p>
+      <h1>Vision Club Career Match Challenge</h1>
+      <p class="subtitle">Flip the cards, match the dream career with the right entrance exam, and collect a perfect score!</p>
+
+      <div class="stats">
+  <div class="stat-box">
+    <span class="stat-label">Level</span>
+    <strong id="level">1</strong>
+  </div>
+
+  <div class="stat-box">
+    <span class="stat-label">Score</span>
+    <strong id="score">0</strong>
+  </div>
+
+  <div class="stat-box">
+    <span class="stat-label">Moves</span>
+    <strong id="moves">0</strong>
+  </div>
+
+  <div class="stat-box">
+    <span class="stat-label">Time</span>
+    <strong id="timer">02:00</strong>
+  </div>
+
+  <button id="restartBtn" class="restart-btn">
+    🔄 Restart
+  </button>
+</div>
+    </section>
+
+    <section class="board-area glass-card">
+      <div id="gameBoard" class="game-board" aria-label="Career matching game board"></div>
+      <div id="message" class="message" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+  <div id="gameOverModal" class="game-over-modal">
+  <div class="game-over-card">
+    <h2>⏰ Time's Up!</h2>
+
+    <p>Better Luck Next Time 🌟</p>
+
+    <button id="playAgainBtn" type="button">
+      🔄 Play Again
+    </button>
+  </div>
+</div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
